@@ -1,0 +1,53 @@
+<Window x:Class="WinRadialGuide.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Win Radial Guide"
+        Icon="icon.ico"
+        Width="630"
+        Height="630"
+        WindowStyle="None"
+        Background="#010F172A"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        MouseLeftButtonDown="Window_MouseLeftButtonDown">
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0" ResizeBorderThickness="0" GlassFrameThickness="-1" CornerRadius="0" />
+    </WindowChrome.WindowChrome>
+    <Grid>
+
+        <Canvas x:Name="RadialCanvas" Width="630" Height="630" />
+
+        <Border x:Name="CenterWinButton"
+                Width="146"
+                Height="146"
+                CornerRadius="73"
+                BorderThickness="2"
+                BorderBrush="#4438BDF8"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center">
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#EE1E293B" Offset="0" />
+                    <GradientStop Color="#EE0F172A" Offset="1" />
+                </LinearGradientBrush>
+            </Border.Background>
+            <Border.Effect>
+                <DropShadowEffect Color="#38BDF8" BlurRadius="24" ShadowDepth="0" Opacity="0.55" />
+            </Border.Effect>
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <UniformGrid Rows="2" Columns="2" Width="34" Height="34" Margin="0,0,0,6">
+                    <Border Background="#0284C7" Margin="1.5" CornerRadius="2" />
+                    <Border Background="#0284C7" Margin="1.5" CornerRadius="2" />
+                    <Border Background="#0284C7" Margin="1.5" CornerRadius="2" />
+                    <Border Background="#0284C7" Margin="1.5" CornerRadius="2" />
+                </UniformGrid>
+                <TextBlock Text="WIN"
+                           Foreground="White"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           HorizontalAlignment="Center" />
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
