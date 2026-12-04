@@ -1,5 +1,7 @@
 # Win Radial Guide
 
+![Win Radial Guide](docs/screenshot.png)
+
 An animated radial overlay for Windows designed to **help you learn and memorize `Win + A–Z` keyboard shortcuts**.
 
 Hold the `Win` key (default `400 ms`) to reveal a sleek circular menu around a central `WIN` key. Quick combinations like `Win + E` or `Win + D` work normally without triggering the overlay.
